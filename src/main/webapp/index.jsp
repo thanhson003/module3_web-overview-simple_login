@@ -1,4 +1,5 @@
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<<<<<<< HEAD
 <!DOCTYPE HTML>
 <html>
 <style type="text/css">
@@ -21,5 +22,17 @@
         <input type="submit" value="Sign in"/>
     </div>
 </form>
+=======
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JSP - Hello World</title>
+</head>
+<body>
+<h1><%= "Hello World!" %>
+</h1>
+<br/>
+<a href="hello-servlet">Hello Servlet</a>
+>>>>>>> e6b7173873bf3bd57bbd199badb9b96ba282ba47
 </body>
 </html>
